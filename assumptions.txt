@@ -1,0 +1,13 @@
+PROJECT ASSUMPTIONS AND DECISIONS
+
+1. The application is a beginner-friendly command-line (CLI) program.
+2. Arithmetic accepts decimal numbers and supports +, -, *, / and %.
+3. Division and remainder by zero are rejected with a clear message.
+4. Currency conversion uses the public Frankfurter API and requires internet access.
+5. Currency codes follow the standard three-letter ISO format (for example INR, USD, EUR).
+6. Currency rates are indicative reference rates, not guaranteed bank or card rates.
+7. Unit conversions support length, weight, temperature and time.
+8. Length base unit: metre. Weight base unit: kilogram. Time base unit: second.
+9. Temperature conversion uses Celsius as the intermediate unit.
+10. Invalid choices, unsupported units and network errors are handled without crashing the menu.
+11. No personal data is collected or stored.
